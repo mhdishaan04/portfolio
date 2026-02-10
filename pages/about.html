@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+    <nav class="navbar" id="myTopnav">
+        <button class="menu-icon" onclick="toggleNav()">&#9776;</button>
+        <a href="../index.html">Home</a>
+        <a href="./about.html">About</a>
+        <a href="./project.html">Projects</a>
+        <a href="./contact.html">Contact</a>
+    </nav>
+    <main class="about-container">
+        <h1 class="abt-heading">About Me</h1>
+        <p class="abt-content">Computer Science Engineering student with a passion for Product Building and Rapid
+            Prototyping. Skilled in translating concepts into functional applications using Python, SQL, and Web
+            Technologies. Strong grasp of Programming Fundamentals and Data Engineering concepts, with a focus on
+            leveraging modern tools to solve real-world problems. Eager to apply an adaptive learning mindset in a
+            challenging development role.</p>
+
+        <section>
+            <h2>Education</h2>
+            <div class="education-cards">
+                <h4>St. Joseph Engineering College</h4>
+                <p>Bachelor of Engineering in Computer Science and Engineering</p>
+                <p style="text-align: right; padding-right: 20px;">2022 - 2026</p>
+            </div>
+            <div class="education-cards">
+                <h4>Vidyodaya Pre-University College</h4>
+                <p>PCME-Electronics</p>
+                <p style="text-align: right; padding-right: 20px;">2020 - 2022</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Skills</h2>
+            <div class="skills-cards">
+                <h4>Programming Fundamentals</h4>
+                <div class="skills-content">Python</div>
+                <div class="skills-content">Java</div>
+                <div class="skills-content">C</div>
+                <div class="skills-content">SQL</div>
+            </div>
+            <div class="skills-cards">
+                <h4>Web Development</h4>
+                <div class="skills-content">HTML5</div>
+                <div class="skills-content">CSS</div>
+                <div class="skills-content">JavaScript</div>
+            </div>
+            <div class="skills-cards">
+                <h4>Data & AI Exposure</h4>
+                <div class="skills-content">Pandas</div>
+                <div class="skills-content">NumPy</div>
+                <div class="skills-content">Computer Vision Concepts (OpenCV)</div>
+                <div class="skills-content">LLM Usage</div>
+            </div>
+            <div class="skills-cards">
+                <h4>Tools & Workflow</h4>
+                <div class="skills-content">Git/GitHub</div>
+                <div class="skills-content">VS Code</div>
+                <div class="skills-content">Netlify</div>
+                <div class="skills-content">Database Management (MySQL)</div>
+                <div class="skills-content">Debugging</div>
+            </div>
+        </section>
+
+    </main>
+
+
+
+
+
+
+
+
+    <footer>
+        <div>Quick Links
+            <a href="../index.html">Home</a>
+            <a href="./about.html">About</a>
+            <a href="./project.html">Projects</a>
+            <a href="./contact.html">Contact</a>
+        </div>
+        <p>Copyright © 2026 Mohammed Ishaan</p>
+    </footer>
+    <script>
+        function toggleNav() {
+            var x = document.getElementById("myTopnav");
+            if (x.className === "navbar") {
+                x.className += " responsive";
+            } else {
+                x.className = "navbar";
+            }
+        }
+    </script>
+</body>
+
+</html>

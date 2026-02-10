@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+    <nav class="navbar" id="myTopnav">
+        <button class="menu-icon" onclick="toggleNav()">&#9776;</button>
+        <a href="../index.html">Home</a>
+        <a href="./about.html">About</a>
+        <a href="./project.html">Projects</a>
+        <a href="./contact.html">Contact</a>
+    </nav>
+    <main>
+        <h2>Projects</h2>
+        <div class="project-container">
+            <div class="project-card">
+                <h3>CodeVault</h3>
+                <img src="../imgs/codevw.png" alt="">
+                <p> Deployed a centralized repository for developers to store and retrieve code snippets.
+                    Designed a clean, minimal UI to enhance readability and ease of navigation.
+                    Implemented search logic using JavaScript to filter through the code vault.
+                </p>
+                <button
+                    onclick="window.location.href ='https://github.com/mhdishaan04/codevault-website'">GitHub</button>
+                <button onclick="window.location.href ='https://codevw.netlify.app'">Project Link</button>
+            </div>
+
+            <div class="project-card">
+                <h3>ApnaTurf</h3>
+                <img src="../imgs/apnaturf.png" alt="">
+                <p> Designed and deployed a responsive web platform for managing sports turf bookings.Built the frontend
+                    interface allowing users to view slot availability and book sessions.Structured the database queries
+                    to handle user details and booking history.
+                </p>
+                <button onclick="window.location.href ='https://github.com/mhdishaan04/ApnaTurf-app'">GitHub</button>
+                <button onclick="window.location.href ='https://apnaturf.netlify.app'">Project Link</button>
+            </div>
+
+            <div class="project-card">
+                <h3>Recipe Website</h3>
+                <img src="../imgs/Chefd.png" alt="">
+                <p>A recipe website built using HTML, CSS and JavaScript</p>
+                <button onclick="window.location.href ='https://github.com/mhdishaan04/myrecipes'">GitHub</button>
+                <button onclick="window.location.href ='https://mhdishaan04.github.io/myrecipes/'">Project Link</button>
+            </div>
+
+            <div class="project-card">
+                <h3>Weather App</h3>
+                <img src="../imgs/wapp.png" alt="">
+                <p>A Weather App built using HTML, CSS and JavaScript</p>
+                <button onclick="window.location.href ='https://github.com/mhdishaan04/weather-app'">GitHub</button>
+                <button onclick="window.location.href ='https://mhdishaan04.github.io/weather-app/'">Project
+                    Link</button>
+            </div>
+
+        </div>
+    </main>
+    </div>
+
+
+
+
+
+
+
+    <footer>
+        <div>Quick Links:
+            <a href="../index.html">Home</a>
+            <a href="./about.html">About</a>
+            <a href="./project.html">Projects</a>
+            <a href="./contact.html">Contact</a>
+        </div>
+        <p>Copyright © 2026 Mohammed Ishaan</p>
+    </footer>
+    <script>
+        function toggleNav() {
+            var x = document.getElementById("myTopnav");
+            if (x.className === "navbar") {
+                x.className += " responsive";
+            } else {
+                x.className = "navbar";
+            }
+        }
+    </script>
+</body>
+
+</html>

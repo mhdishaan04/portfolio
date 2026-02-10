@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Portfolio</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+    <nav class="navbar" id="myTopnav">
+        <button class="menu-icon" onclick="toggleNav()">&#9776;</button>
+        <a href="../index.html">Home</a>
+        <a href="./about.html">About</a>
+        <a href="./project.html">Projects</a>
+        <a href="./contact.html">Contact</a>
+    </nav>
+
+    <main>
+        <h2>Contact Me</h2>
+        <div class="contact-container">
+            <p>You can reach me at: <a href="mailto:ishaan@example.com">ishaanmohammed509@gmail.com</a></p>
+            <p>Connect on <a href="https://www.linkedin.com/in/mohammed-ishaan/">LinkedIn</a> or <a
+                    href="https://github.com/mhdishaan04">GitHub</a></p>
+        </div>
+    </main>
+
+    <footer>
+        <div>Quick Links
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="./about.html">About</a></li>
+                <li><a href="./project.html">Projects</a></li>
+                <li><a href="./contact.html">Contact</a></li>
+            </ul>
+        </div>
+        <p>Copyright © 2026 Mohammed Ishaan</p>
+    </footer>
+
+    <script>
+        function toggleNav() {
+            var x = document.getElementById("myTopnav");
+            if (x.className === "navbar") {
+                x.className += " responsive";
+            } else {
+                x.className = "navbar";
+            }
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <video src="https://www.pexels.com/download/video/3130284/" autoplay loop muted id="bg-video"></video>
+    <div class="blur-overlay">
+        <nav class="navbar" id="myTopnav">
+            <button class="menu-icon" onclick="toggleNav()">&#9776;</button>
+            <a href="./index.html">Home</a>
+            <a href="./pages/about.html">About</a>
+            <a href="./pages/project.html">Projects</a>
+            <a href="./pages/contact.html">Contact</a>
+        </nav>
+        <main class="main-content">
+            <p class="name">Mohammed Ishaan</p>
+            <p>Full Stack Web Developer, Designer, Learner</p>
+            <button onclick="window.location.href ='./pages/about.html'">About Me</button>
+        </main>
+        <div class="explore-container">
+            <p>Explore my work</p>
+            <button onclick="window.location.href ='./pages/project.html'">Projects</button>
+        </div>
+    </div>
+
+
+
+
+
+
+
+    <footer>
+        <div>Quick Links:
+            <a href="./index.html">Home</a>
+            <a href="./pages/about.html">About</a>
+            <a href="./pages/project.html">Projects</a>
+            <a href="./pages/contact.html">Contact</a>
+        </div>
+        <p>Copyright © 2026 Mohammed Ishaan</p>
+    </footer>
+    <script>
+        function toggleNav() {
+            var x = document.getElementById("myTopnav");
+            if (x.className === "navbar") {
+                x.className += " responsive";
+            } else {
+                x.className = "navbar";
+            }
+        }
+    </script>
+</body>
+
+</html>
