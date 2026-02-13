@@ -310,12 +310,16 @@ footer {
     background-color: #0D0D0D;
     color: white;
     padding: 10px;
-    display: flex;
-    text-align: center;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-around;
     font-family: 'Courier New', Courier, monospace;
+}
+
+.qlinks{
+    display: grid;
+    padding-bottom: 10px;
+}
+
+a{
+    padding: 10px;
 }
 
 footer p {
@@ -375,3 +379,4 @@ body {
     color: white;
     z-index: -1;
 }
+
